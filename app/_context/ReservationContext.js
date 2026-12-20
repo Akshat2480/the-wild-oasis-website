@@ -6,7 +6,7 @@ const ReservationContext = createContext();
 
 const initialState = { from: undefined, to: undefined };
 
-function ReservationProvier({ children }) {
+function ReservationProvider({ children }) {
   const [range, setRange] = useState(initialState);
   const resetRange = () => setRange(initialState);
 
@@ -26,4 +26,4 @@ function useReservation() {
   return context;
 }
 
-export { ReservationProvier, useReservation };
+export { ReservationProvider, useReservation };
